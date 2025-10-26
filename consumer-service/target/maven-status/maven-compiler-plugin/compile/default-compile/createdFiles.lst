@@ -1,0 +1,6 @@
+com\example\consumer\controller\MessageController.class
+com\example\consumer\ConsumerApplication.class
+com\example\consumer\config\KafkaConsumerConfig.class
+com\example\consumer\repository\MessageRepository.class
+com\example\consumer\entity\MessageEntity.class
+com\example\consumer\listener\MessageListener.class
